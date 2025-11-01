@@ -18,13 +18,16 @@ From AI-powered applications to IoT-based systems, I also specialize in **front-
 ---
 
 ## 💼 Projects
-### Accelerating Drug Discovery with Generative AI
-A research-oriented assistant that uses generative models to prioritize and propose candidate molecules.
+### Café Management System
+A full-stack system to streamline order processing, inventory tracking, and billing with an intuitive interface for staff to manage orders, monitor stock, and generate invoices efficiently.
 
-### Smart Food Scanner System
-IoT + gas/VOC sensors + mobile app to detect spoilage/allergens and reduce food waste.
+### Fish Spoilage Detector
+IoT-based real-time system using ESP32 and gas sensors to assess fish freshness. Displays spoilage status on an LCD and triggers LED alerts to prevent consumption of spoiled fish.
 
-### Fake Product Review Identifier
+### Automated Bird Deterrent System (Ongoing)
+A deep learning–based computer vision system that detects bird activity and automatically activates deterrent mechanisms for real-time monitoring in airport environments.
+
+### Fake Product Review Identifier(Ongoing)
 Transformer-based classifier (BERT/RoBERTa/XLNet) trained on the Deceptive Opinion Spam Corpus.
 
 > See more: [GitHub profile projects](https://github.com/Shahz-ft?tab=repositories)

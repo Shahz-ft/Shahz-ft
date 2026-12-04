@@ -194,7 +194,7 @@ An IoT-based prototype designed to assess fish freshness using gas sensors and a
 
 <img height="180" src="./profile/stats.svg" alt="GitHub Statistics" />
 
-<img height="200" src="./profile/top-langs.svg" alt="Top Languages" />
+<img height="500" src="./profile/top-langs.svg" alt="Top Languages" />
 
 <br/><br/>
 

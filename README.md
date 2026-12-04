@@ -189,17 +189,26 @@ An IoT-based prototype designed to assess fish freshness using gas sensors and a
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Shahz-ft&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Stats"
+    height="180"
+  />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Shahz-ft&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahz-ft&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+    height="180"
+  />
+</p>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahz-ft&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=Shahz-ft&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-
-</div>
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Shahz-ft&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
+</p>
 
 ---
 
